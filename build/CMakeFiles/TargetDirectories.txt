@@ -1,0 +1,9 @@
+/home/vadim/workspace/db_schematic/build/CMakeFiles/db_schematic.dir
+/home/vadim/workspace/db_schematic/build/CMakeFiles/edit_cache.dir
+/home/vadim/workspace/db_schematic/build/CMakeFiles/rebuild_cache.dir
+/home/vadim/workspace/db_schematic/build/CMakeFiles/list_install_components.dir
+/home/vadim/workspace/db_schematic/build/CMakeFiles/install.dir
+/home/vadim/workspace/db_schematic/build/CMakeFiles/install/local.dir
+/home/vadim/workspace/db_schematic/build/CMakeFiles/install/strip.dir
+/home/vadim/workspace/db_schematic/build/CMakeFiles/db_schematic_autogen_timestamp_deps.dir
+/home/vadim/workspace/db_schematic/build/CMakeFiles/db_schematic_autogen.dir

@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_db_schematic_FILE /home/vadim/workspace/db_schematic/build/db_schematic)
+set(__QT_DEPLOY_TARGET_db_schematic_TYPE EXECUTABLE)
